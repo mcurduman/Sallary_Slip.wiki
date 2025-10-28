@@ -1,1 +1,1 @@
-© 2010s Dev Energy. Powered by caffeine and Stack Overflow answers from 2013.
+© 2010s Dev Energy. Powered by caffeine
