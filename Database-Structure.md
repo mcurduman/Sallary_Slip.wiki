@@ -5,14 +5,13 @@
 * My salary slip
 
 ## Entities:
-1. Employee
-2. Position
-3. Discipline
-4. Deduction
-5. Employee Deductions
-5. Allowance
-6. Employee Allowances 
-7. Benefit
-8. Employee Benefits
+1. Employee: _sk_, id, first_name, last_name, username, email, hashed_password, _manager_id_, effective_start_date, effectove_end_date, is_current, _discipline_id_, _position_id_
+2. Position: id, title
+3. Discipline: id, name
+4. Deduction: id, name (CASS, CAS)
+5. Employee Deductions: id, deduction_id, percentage 
+6. Employee Base Salary: id, employee_id, base_salary, effective_date
+7. Benefit: id, name
+8. Employee Benefits: id, em
 9. Payroll Record
 10. Monthly Timecard
