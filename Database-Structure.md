@@ -18,5 +18,5 @@
 ## Design Trade-Off
 * Simplified the Timecard model for practicality and faster delivery, prioritizing core payroll functionality over full feature complexity
 
-##Diagram
+## Diagram
 <img width="3107" alt="Untitled diagram-2025-10-29-091739" src="https://github.com/user-attachments/assets/d241dfbb-7f6c-42c1-8f7a-97c60d723c6b" />
