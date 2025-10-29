@@ -5,13 +5,18 @@
 * My salary slip
 
 ## Entities:
-1. Employee: _sk_, id, first_name, last_name, username, email, hashed_password, _manager_id_, effective_start_date, effectove_end_date, is_current, _discipline_id_, _position_id_
-2. Position: id, title
-3. Discipline: id, name
-4. Deduction: id, name (CASS, CAS)
-5. Employee Deductions: id, deduction_id, percentage 
-6. Employee Base Salary: id, employee_id, base_salary, effective_date
-7. Benefit: id, name
-8. Employee Benefits: id, em
-9. Payroll Record
-10. Monthly Timecard
+1. **User**: id, username, hashed_password, email, role
+2. **Employee**: id, national_id, first_name, middle_name, last_name, email, user_id, position_id, manager_id, discipline_id, employment_status, hire_date, termination_date
+3. **EmployeeBenefit**: id, employee_id, type, amount, percentage, calculation_method, taxable, periodicity, effective_start_date, effective_end_date
+4. **EmployeeDeduction**: id, employee_id, type, amount, percentage, calculation_method, periodicity, effective_start_date, effective_end_date
+5. **EmployeeBaseSalary**: id, employee_id, base_salary, tax_percentage, effective_start_date, effective_end_date
+6. **PayrollRecord**: id, employee_id, year, month, gross_pay, net_pay, total_deductions, run_date
+7. **Timecard**: id, employee_id, year, month, approved_by, worked_days, paid_leave_days, unpaid_leave_days, worked_hours, overtime_hours
+8. **Position**: id, title, grade
+9. **Discipline**: id, name
+
+## Design Trade-Off
+* Simplified the Timecard model for practicality and faster delivery, prioritizing core payroll functionality over full feature complexity
+
+##Diagram
+<img width="3107" alt="Untitled diagram-2025-10-29-091739" src="https://github.com/user-attachments/assets/d241dfbb-7f6c-42c1-8f7a-97c60d723c6b" />
