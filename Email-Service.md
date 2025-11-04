@@ -1,6 +1,3 @@
-This page explains how the Mailtrap tutorials were used to build the EmailService for sending both batch and single emails with templates and attachments.
-
-***
 ### [Batch Mail Sending](https://github.com/mailtrap/mailtrap-python/blob/main/examples/sending/batch_sending_with_template.py)
 
 The batch sending feature is based on Mailtrap’s Batch Sending with Template tutorial. It uses a shared email template and sends personalized messages to multiple recipients in one request. For each recipient, it fills in dynamic template variables like name, month, and date, and attaches a unique PDF payslip encoded in base64. All messages are grouped and sent through the Mailtrap bulk client, making it efficient for large batches of emails.
